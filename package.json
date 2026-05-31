@@ -1,0 +1,15 @@
+{
+  "name": "movie-offline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o dist/styles.css --minify",
+    "watch": "tailwindcss -i src/input.css -o dist/styles.css --watch",
+    "validate": "node scripts/validate-data.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
