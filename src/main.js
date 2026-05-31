@@ -1,6 +1,11 @@
 import { startRouter, navigate } from './router.js';
 import { setCatalog, getCatalog, getProfile } from './store.js';
 import { renderBrowse } from './views/browse.js';
+import { renderDetail } from './views/detail.js';
+import { renderWatch } from './views/watch.js';
+import { renderSearch } from './views/search.js';
+import { renderGenre } from './views/genre.js';
+import { renderMyList } from './views/myList.js';
 
 const app = () => document.getElementById('app');
 
@@ -14,11 +19,11 @@ async function loadCatalog() {
 const handlers = {
   root: () => { navigate(getProfile() ? '#/browse' : '#/profiles-none'); },
   browse: () => { renderBrowse(app()); },
-  genre: (p) => { app().textContent = 'genre ' + p.slug; },
-  search: (p) => { app().textContent = 'search ' + p.q; },
-  title: (p) => { app().textContent = 'title ' + p.id; },
-  watch: (p) => { app().textContent = 'watch ' + p.id; },
-  'my-list': () => { app().textContent = 'my-list'; },
+  genre: (p) => { renderGenre(app(), p.slug); },
+  search: (p) => { renderSearch(app(), p.q); },
+  title: (p) => { renderDetail(app(), p.id); },
+  watch: (p) => { renderWatch(app(), p.id); },
+  'my-list': () => { renderMyList(app()); },
   notfound: () => { navigate('#/browse'); }
 };
 
