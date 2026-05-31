@@ -1,0 +1,51 @@
+{
+  "genres": [
+    { "slug": "action", "name": "Action" },
+    { "slug": "scifi", "name": "Sci-Fi" },
+    { "slug": "drama", "name": "Drama" }
+  ],
+  "movies": [
+    {
+      "id": "m001",
+      "title": "Neon Horizon",
+      "year": 2024,
+      "genres": ["action", "scifi"],
+      "rating": "PG-13",
+      "runtime": 128,
+      "synopsis": "A pilot races to stop a collapsing orbital city.",
+      "cast": ["A. Vega", "L. Ström", "R. Okafor"],
+      "poster": "assets/img/poster/m001.jpg",
+      "backdrop": "assets/img/backdrop/m001.jpg",
+      "video": "assets/video/sample.mp4",
+      "featured": true
+    },
+    {
+      "id": "m002",
+      "title": "Quiet Tide",
+      "year": 2022,
+      "genres": ["drama"],
+      "rating": "R",
+      "runtime": 102,
+      "synopsis": "A fisherman confronts his past over one long season.",
+      "cast": ["M. Hale", "J. Park"],
+      "poster": "assets/img/poster/m002.jpg",
+      "backdrop": "assets/img/backdrop/m002.jpg",
+      "video": "assets/video/sample.mp4",
+      "featured": false
+    },
+    {
+      "id": "m003",
+      "title": "Iron Verdict",
+      "year": 2023,
+      "genres": ["action", "drama"],
+      "rating": "PG-13",
+      "runtime": 117,
+      "synopsis": "A detective uncovers corruption inside her own precinct.",
+      "cast": ["S. Cole", "D. Mensah"],
+      "poster": "assets/img/poster/m003.jpg",
+      "backdrop": "assets/img/backdrop/m003.jpg",
+      "video": "assets/video/sample.mp4",
+      "featured": false
+    }
+  ]
+}
