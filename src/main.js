@@ -1,5 +1,6 @@
 import { startRouter, navigate } from './router.js';
 import { setCatalog, getCatalog, getProfile } from './store.js';
+import { renderBrowse } from './views/browse.js';
 
 const app = () => document.getElementById('app');
 
@@ -12,7 +13,7 @@ async function loadCatalog() {
 // Handlers are filled in by later tasks; stubs prove the wiring now.
 const handlers = {
   root: () => { navigate(getProfile() ? '#/browse' : '#/profiles-none'); },
-  browse: () => { app().textContent = 'browse'; },
+  browse: () => { renderBrowse(app()); },
   genre: (p) => { app().textContent = 'genre ' + p.slug; },
   search: (p) => { app().textContent = 'search ' + p.q; },
   title: (p) => { app().textContent = 'title ' + p.id; },
