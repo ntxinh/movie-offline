@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Self-host substitute fonts (Inter ~ BinanceNova, JetBrains Mono ~ BinancePlex).
+   Drop .woff2 files into assets/fonts/. Falls back to system stack if absent. */
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-Variable.woff2') format('woff2');
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+@layer base {
+  html, body { @apply bg-canvas-dark text-body font-nova; }
+}
+
+@layer components {
+  .btn-primary { @apply bg-primary text-on-primary text-button rounded-md px-lg h-10 inline-flex items-center justify-center active:bg-primary-active; }
+  .btn-primary-pill { @apply bg-primary text-on-primary text-button rounded-pill px-xl h-11 inline-flex items-center justify-center active:bg-primary-active; }
+  .btn-secondary-dark { @apply bg-surface-card-dark text-on-dark text-button rounded-md px-lg h-10 inline-flex items-center justify-center; }
+  .num { @apply font-plex; }
+  .row-scroll { @apply flex gap-lg overflow-x-auto pb-md; scrollbar-width: none; }
+  .row-scroll::-webkit-scrollbar { display: none; }
+}
