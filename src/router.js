@@ -14,6 +14,7 @@ export function parseHash(hash) {
     case 'watch': return segs[1] ? { name: 'watch', params: { id: segs[1] } } : { name: 'notfound', params: {} };
     case 'search': return { name: 'search', params: { q: query.q || '' } };
     case 'my-list': return { name: 'my-list', params: {} };
+    case 'profiles': return { name: 'profiles', params: {} };
     default: return { name: 'notfound', params: {} };
   }
 }

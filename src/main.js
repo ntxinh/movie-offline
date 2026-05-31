@@ -6,6 +6,7 @@ import { renderWatch } from './views/watch.js';
 import { renderSearch } from './views/search.js';
 import { renderGenre } from './views/genre.js';
 import { renderMyList } from './views/myList.js';
+import { renderProfiles } from './views/profiles.js';
 
 const app = () => document.getElementById('app');
 
@@ -17,7 +18,8 @@ async function loadCatalog() {
 
 // Handlers are filled in by later tasks; stubs prove the wiring now.
 const handlers = {
-  root: () => { navigate(getProfile() ? '#/browse' : '#/profiles-none'); },
+  root: () => { navigate(getProfile() ? '#/browse' : '#/profiles'); },
+  profiles: () => { renderProfiles(app()); },
   browse: () => { renderBrowse(app()); },
   genre: (p) => { renderGenre(app(), p.slug); },
   search: (p) => { renderSearch(app(), p.q); },

@@ -26,3 +26,6 @@ test('my-list', () => {
 test('unknown -> notfound', () => {
   assert.deepEqual(parseHash('#/nope/x'), { name: 'notfound', params: {} });
 });
+test('profiles', () => {
+  assert.deepEqual(parseHash('#/profiles'), { name: 'profiles', params: {} });
+});
